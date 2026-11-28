@@ -1,5 +1,4 @@
-# Insertion Sort
-Author: Ilgim Altay Acar
+## Insertion Sort
 
 Bu dosya Insertion Sort Projesinin çözümünü içermektedir.
 
